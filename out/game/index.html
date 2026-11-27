@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Escape — outrun the farmer before Thanksgiving</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #2b1a0e; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif; }
+  #wrap { position: relative; width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #f7b267; border-radius: 8px; }
+  #status { color: #f7d774; text-align: center; padding: 10px 0 0; font-size: 15px; min-height: 22px; }
+  #help { color: #c9a37e; text-align: center; font-size: 13px; padding-bottom: 10px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<div id="status">Loading…</div>
+<div id="help">SPACE / ↑ / click: jump &nbsp;·&nbsp; ↓ / S: slide &nbsp;·&nbsp; P: pause &nbsp;·&nbsp; R: restart &nbsp;·&nbsp; M: mute</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
